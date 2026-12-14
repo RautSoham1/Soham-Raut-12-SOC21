@@ -14,3 +14,10 @@ int main() {
  
     return 0; 
 }
+
+/*
+===== SAMPLE OUTPUT =====
+(Sample input: 5)
+
+Enter the radius of the circle: Area of the circle = 78.54
+*/
